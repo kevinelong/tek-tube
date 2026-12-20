@@ -1,5 +1,6 @@
 /target
 
+<<<<<<< HEAD
 # --- dependency stores, caches and build output (added 2026-11-05) ---
 node_modules/
 bower_components/
@@ -25,3 +26,7 @@ DerivedData/
 .cache/
 .DS_Store
 Thumbs.db
+=======
+# plan-loop runtime state, never committed
+logs/
+>>>>>>> 94907fe (gitignore: plan-loop runtime state under logs/)
